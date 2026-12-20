@@ -1,0 +1,26 @@
+{
+  "updated_at": "2026-12-20T07:50:57Z",
+  "apps": {
+    "com.carhomelite.launcher": {
+      "name": "CarHomeLite",
+      "versionCode": 9,
+      "versionName": "2.0.0",
+      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/carhomelite-v2.0.0/CarHomeLite-v2.0.0.apk",
+      "notes": "Виджет и голос для Яндекс Музыки Lite + MyTube, крупные кнопки, Android Auto, Избранные контакты, логи отладки и обновления с GitHub."
+    },
+    "com.carautoconnect.app": {
+      "name": "CarAutoConnect",
+      "versionCode": 6,
+      "versionName": "1.4.0",
+      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/carautoconnect-v1.4.0/CarAutoConnect-v1.4.0.apk",
+      "notes": "Мультипрофильная синхронизация контактов (не затирает контакты другого водителя) + автообновление с GitHub."
+    },
+    "com.israbars.mytube": {
+      "name": "MyTube",
+      "versionCode": 30,
+      "versionName": "0.14.3",
+      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/mytube-v0.14.3/MyTube-v0.14.3.apk",
+      "notes": "Адаптивный голосовой поиск Groq + альбомный авто-режим «Только аудио» с крупными кнопками."
+    }
+  }
+}
