@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-20T15:49:02Z",
+  "updated_at": "2026-12-20T16:58:43Z",
   "apps": {
     "com.carhomelite.launcher": {
       "name": "CarHomeLite",
-      "versionCode": 14,
-      "versionName": "2.4.0",
-      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/carhomelite-v2.4.0/CarHomeLite-v2.4.0.apk",
-      "notes": "Умный угадыватель песен по словам/фильмам/настроению (Groq llama-3.3-70b) + понимание свободных команд и аппаратный голосовой Mute."
+      "versionCode": 15,
+      "versionName": "2.5.0",
+      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/carhomelite-v2.5.0/CarHomeLite-v2.5.0.apk",
+      "notes": "Раздельные контакты и Избранное для двух водителей с автопривязкой к Bluetooth-телефону + голосовой поиск сначала по активному водителю."
     },
     "com.carautoconnect.app": {
       "name": "CarAutoConnect",
