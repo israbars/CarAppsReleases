@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-20T17:58:19Z",
+  "updated_at": "2026-12-20T21:40:05Z",
   "apps": {
     "com.carhomelite.launcher": {
       "name": "CarHomeLite",
-      "versionCode": 16,
-      "versionName": "2.5.1",
-      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/carhomelite-v2.5.1/CarHomeLite-v2.5.1.apk",
-      "notes": "Исправлен автоперебор Bluetooth (C_CONNECT_DEVICE=24), убрана ошибочная автопривязка S24, кэш-бастер и понятная ошибка часов для GitHub-обновлений."
+      "versionCode": 17,
+      "versionName": "2.5.2",
+      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/carhomelite-v2.5.2/CarHomeLite-v2.5.2.apk",
+      "notes": "Строгая изоляция голосового поиска контактов по подключённому BT-профилю, живое переключение профиля в окне «Звонки» при смене Bluetooth-телефона и сохранение lastConnectedMac после перезагрузки (первая попытка сразу к другому телефону)."
     },
     "com.carautoconnect.app": {
       "name": "CarAutoConnect",
@@ -17,10 +17,10 @@
     },
     "com.israbars.mytube": {
       "name": "MyTube",
-      "versionCode": 30,
-      "versionName": "0.14.3",
-      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/mytube-v0.14.3/MyTube-v0.14.3.apk",
-      "notes": "Адаптивный голосовой поиск Groq + альбомный авто-режим «Только аудио» с крупными кнопками."
+      "versionCode": 31,
+      "versionName": "0.15.0",
+      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/mytube-v0.15.0/MyTube-v0.15.0.apk",
+      "notes": "Единый APK с отключаемым «Авторежимом (магнитола)» (по умолчанию выключен — телефон не меняется): боковая панель навигации без Shorts, сетка видео 2–3 колонки, крупный аудиоплеер с очередью и автоподбором похожих треков, увеличенный мини-плеер, экран не гаснет и прямое обновление с GitHub."
     }
   }
 }
