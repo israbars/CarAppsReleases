@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-20T16:58:43Z",
+  "updated_at": "2026-12-20T17:58:19Z",
   "apps": {
     "com.carhomelite.launcher": {
       "name": "CarHomeLite",
-      "versionCode": 15,
-      "versionName": "2.5.0",
-      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/carhomelite-v2.5.0/CarHomeLite-v2.5.0.apk",
-      "notes": "Раздельные контакты и Избранное для двух водителей с автопривязкой к Bluetooth-телефону + голосовой поиск сначала по активному водителю."
+      "versionCode": 16,
+      "versionName": "2.5.1",
+      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/carhomelite-v2.5.1/CarHomeLite-v2.5.1.apk",
+      "notes": "Исправлен автоперебор Bluetooth (C_CONNECT_DEVICE=24), убрана ошибочная автопривязка S24, кэш-бастер и понятная ошибка часов для GitHub-обновлений."
     },
     "com.carautoconnect.app": {
       "name": "CarAutoConnect",
