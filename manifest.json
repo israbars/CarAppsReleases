@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-21T16:02:58Z",
+  "updated_at": "2026-12-21T21:31:38Z",
   "apps": {
     "com.carhomelite.launcher": {
       "name": "CarHomeLite",
-      "versionCode": 19,
-      "versionName": "2.6.1",
-      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/carhomelite-v2.6.1/CarHomeLite-v2.6.1.apk",
-      "notes": "Быстрое переключение Waze ↔ Яндекс Музыка ↔ MyTube + мини-плеер в плавающем меню, громкие PCM-сигналы начала/конца записи (AudioTrack вместо ToneGenerator), ручное подтверждение распознанного адреса (без автотаймера, с правкой и повтором) и предпросмотр маршрута в Waze и Google Картах с выбором альтернатив вручную."
+      "versionCode": 20,
+      "versionName": "2.7.0",
+      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/carhomelite-v2.7.0/CarHomeLite-v2.7.0.apk",
+      "notes": "Добавлена сворачиваемая боковая панель плеера 1/4 экрана поверх Waze/Google Карт (Вариант Б): открывается вручную из плавающего кружка, показывает часы, GPS-скорость, переключатель Яндекс/MyTube, обложку, прогресс, крупные кнопки ⏮/⏯/⏭ и быстрые иконки Помощник/Маршрут/Звонки/Домой. В Настройках добавлен выбор стороны панели (Справа / Слева)."
     },
     "com.carautoconnect.app": {
       "name": "CarAutoConnect",
