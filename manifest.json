@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-23T12:52:02Z",
+  "updated_at": "2026-12-23T14:49:51Z",
   "apps": {
     "com.carhomelite.launcher": {
       "name": "CarHomeLite",
-      "versionCode": 25,
-      "versionName": "2.10.0",
-      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/carhomelite-v2.10.0/CarHomeLite-v2.10.0.apk",
-      "notes": "Упрощено меню плавающей круглой кнопки до 4 крупных кнопок 2×2 (Помощник, Звонки, Звук/Mute, Домой). Добавлен приём геолокации и ссылок с телефона через CarAutoConnect (Waze / Google Карты / MyTube). Добавлена всплывающая плашка входящих сообщений WhatsApp (автозакрытие через 7 сек, без озвучки) с голосовым ответом через Groq прямо в чат."
+      "versionCode": 26,
+      "versionName": "2.10.1",
+      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/carhomelite-v2.10.1/CarHomeLite-v2.10.1.apk",
+      "notes": "Исправлена ошибка отправки голосового ответа в WhatsApp: разрешён локальный HTTP-трафик к телефону (usesCleartextTraffic) и очищен IPv4-адрес телефона от префикса ::ffff:."
     },
     "com.carautoconnect.app": {
       "name": "CarAutoConnect",
