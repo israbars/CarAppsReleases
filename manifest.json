@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-22T19:16:27Z",
+  "updated_at": "2026-12-23T12:52:02Z",
   "apps": {
     "com.carhomelite.launcher": {
       "name": "CarHomeLite",
-      "versionCode": 24,
-      "versionName": "2.9.0",
-      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/carhomelite-v2.9.0/CarHomeLite-v2.9.0.apk",
-      "notes": "Root Split-Screen (Magisk): навигатор (Waze / Google Карты) ВСЕГДА строго слева, музыка (Яндекс Музыка Lite / MyTube) ВСЕГДА строго справа, автоматическая пропорция 2/3 + 1/3 (850×720, настраивается в Настройках: 2/3+1/3, 60/40, 50/50). Исправлен запуск Google Карт + Музыка в сплите, добавлена защита от всплывающего окна Bluetooth при загрузке (не мешает звонкам) и тихая установка обновлений с GitHub через Root."
+      "versionCode": 25,
+      "versionName": "2.10.0",
+      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/carhomelite-v2.10.0/CarHomeLite-v2.10.0.apk",
+      "notes": "Упрощено меню плавающей круглой кнопки до 4 крупных кнопок 2×2 (Помощник, Звонки, Звук/Mute, Домой). Добавлен приём геолокации и ссылок с телефона через CarAutoConnect (Waze / Google Карты / MyTube). Добавлена всплывающая плашка входящих сообщений WhatsApp (автозакрытие через 7 сек, без озвучки) с голосовым ответом через Groq прямо в чат."
     },
     "com.carautoconnect.app": {
       "name": "CarAutoConnect",
-      "versionCode": 7,
-      "versionName": "1.5.0",
-      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/carautoconnect-v1.5.0/CarAutoConnect-v1.5.0.apk",
-      "notes": "Автоматически проверяет статус мобильного интернета и сам включает его перед точкой доступа (без Shizuku)."
+      "versionCode": 8,
+      "versionName": "1.6.0",
+      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/carautoconnect-v1.6.0/CarAutoConnect-v1.6.0.apk",
+      "notes": "Добавлен системный пункт «Поделиться → 🚗 В машину» для геолокации (WhatsApp, Waze, Google Карты с распаковкой коротких ссылок) и ссылок YouTube (сразу в MyTube), с авто-очередью до посадки в авто. Добавлена пересылка входящих уведомлений WhatsApp на магнитолу (только когда телефон в машине, фильтр личных чатов) и поддержка голосового ответа через RemoteInput."
     },
     "com.israbars.mytube": {
       "name": "MyTube",
