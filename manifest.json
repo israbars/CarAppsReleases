@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T10:27:34Z",
+  "updated_at": "2026-12-25T16:45:39Z",
   "apps": {
     "com.carhomelite.launcher": {
       "name": "CarHomeLite",
@@ -17,10 +17,10 @@
     },
     "com.israbars.mytube": {
       "name": "MyTube",
-      "versionCode": 33,
-      "versionName": "0.15.2",
-      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/mytube-v0.15.2/MyTube-v0.15.2.apk",
-      "notes": "Авторежим: умная очередь после голосового поиска (подбираются похожие треки той же группы и жанра с фильтром дубликатов вместо 20 версий одной песни) и автозапуск «Супермикса» / первого микса из вкладки «Музыка» при открытии MyTube (можно отключить в Настройках)."
+      "versionCode": 34,
+      "versionName": "0.15.3",
+      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/mytube-v0.15.3/MyTube-v0.15.3.apk",
+      "notes": "Автовосстановление при ERROR_CODE_IO_BAD_HTTP_STATUS (HTTP 403/410/416/429): автоматически сбрасывает устаревшую ссылку, переключает YouTube-клиент и продолжает воспроизведение с той же секунды (до 3 попыток). Исправлено обновление очереди похожих треков в updateQueueAndPrefetch() для музыки в авторежиме."
     }
   }
 }
