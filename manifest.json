@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:10:24Z",
+  "updated_at": "2026-12-27T17:47:23Z",
   "apps": {
     "com.carhomelite.launcher": {
       "name": "CarHomeLite",
@@ -17,10 +17,10 @@
     },
     "com.israbars.mytube": {
       "name": "MyTube",
-      "versionCode": 34,
-      "versionName": "0.15.3",
-      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/mytube-v0.15.3/MyTube-v0.15.3.apk",
-      "notes": "Автовосстановление при ERROR_CODE_IO_BAD_HTTP_STATUS (HTTP 403/410/416/429): автоматически сбрасывает устаревшую ссылку, переключает YouTube-клиент и продолжает воспроизведение с той же секунды (до 3 попыток). Исправлено обновление очереди похожих треков в updateQueueAndPrefetch() для музыки в авторежиме."
+      "versionCode": 35,
+      "versionName": "0.15.4",
+      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/mytube-v0.15.4/MyTube-v0.15.4.apk",
+      "notes": "Экспорт скачанных файлов через меню «⋮» в списке загрузок: «Сохранить в Music/MyTube» (или Movies/MyTube) с нормальным названием, конвертация в настоящий MP3 (192 кбит/с, нативный кодер libmp3lame) и отправка «Поделиться» (оригинал или MP3) в Telegram/WhatsApp."
     }
   }
 }
