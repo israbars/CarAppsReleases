@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-27T17:47:23Z",
+  "updated_at": "2026-12-28T20:15:25Z",
   "apps": {
     "com.carhomelite.launcher": {
       "name": "CarHomeLite",
-      "versionCode": 29,
-      "versionName": "2.13.0",
-      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/carhomelite-v2.13.0/CarHomeLite-v2.13.0.apk",
-      "notes": "Турбо-подключение Wi-Fi (TurboWifiHelper): после пробуждения и подключения телефона по Bluetooth лаунчер запускает частые сканы Wi-Fi каждые 2.5с (до подключения сети), устраняя 20-секундное ожидание системного таймера Android 10. Через Root на старте также закрепляется wifi_scan_throttle_enabled=0."
+      "versionCode": 30,
+      "versionName": "2.14.0",
+      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/carhomelite-v2.14.0/CarHomeLite-v2.14.0.apk",
+      "notes": "Встроен локальный офлайн-движок распознавания речи TinyASR INT4 + Silero VAD + TinyLID (гибридный режим TinyASR + Groq LLM, 1-тап загрузка моделей RU+EN и Иврит в Настройках). В шапке лаунчера добавлено отображение активного Bluetooth-телефона (водителя) и уровня заряда телефона (📱/⚡/🪫)."
     },
     "com.carautoconnect.app": {
       "name": "CarAutoConnect",
-      "versionCode": 8,
-      "versionName": "1.6.0",
-      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/carautoconnect-v1.6.0/CarAutoConnect-v1.6.0.apk",
-      "notes": "Добавлен системный пункт «Поделиться → 🚗 В машину» для геолокации (WhatsApp, Waze, Google Карты с распаковкой коротких ссылок) и ссылок YouTube (сразу в MyTube), с авто-очередью до посадки в авто. Добавлена пересылка входящих уведомлений WhatsApp на магнитолу (только когда телефон в машине, фильтр личных чатов) и поддержка голосового ответа через RemoteInput."
+      "versionCode": 9,
+      "versionName": "1.7.0",
+      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/carautoconnect-v1.7.0/CarAutoConnect-v1.7.0.apk",
+      "notes": "Автоматическая передача уровня заряда батареи телефона, статуса зарядки и имени профиля в CarHomeLite (POST /phone_status) во время подключения к Bluetooth автомобиля."
     },
     "com.israbars.mytube": {
       "name": "MyTube",
