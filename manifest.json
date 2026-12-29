@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28T20:15:25Z",
+  "updated_at": "2026-12-29T05:37:17Z",
   "apps": {
     "com.carhomelite.launcher": {
       "name": "CarHomeLite",
-      "versionCode": 30,
-      "versionName": "2.14.0",
-      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/carhomelite-v2.14.0/CarHomeLite-v2.14.0.apk",
-      "notes": "Встроен локальный офлайн-движок распознавания речи TinyASR INT4 + Silero VAD + TinyLID (гибридный режим TinyASR + Groq LLM, 1-тап загрузка моделей RU+EN и Иврит в Настройках). В шапке лаунчера добавлено отображение активного Bluetooth-телефона (водителя) и уровня заряда телефона (📱/⚡/🪫)."
+      "versionCode": 31,
+      "versionName": "2.15.0",
+      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/carhomelite-v2.15.0/CarHomeLite-v2.15.0.apk",
+      "notes": "Новый главный экран (Вариант F — DUDUOS / HyperOS Minimal): убрана иллюстрация машины, слева компактный цифровой Speed HUD со шкалой, часами, погодой по GPS, статусом Wi-Fi/BT/заряда и кнопкой сплита; справа живой мини-плеер (Яндекс Музыка / MyTube), сетка 4x2 и голосовой док. Добавлен определитель входящего Bluetooth-звонка поверх всех окон по LocalContacts (+972/05X) с кнопками Ответить/Сбросить. Убран общий голосовой помощник — кнопка Музыка везде сразу спрашивает источник (Яндекс Музыка или MyTube)."
     },
     "com.carautoconnect.app": {
       "name": "CarAutoConnect",
