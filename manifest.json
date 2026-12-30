@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T10:20:31Z",
+  "updated_at": "2026-12-30T14:40:14Z",
   "apps": {
     "com.carhomelite.launcher": {
       "name": "CarHomeLite",
@@ -24,10 +24,10 @@
     },
     "com.israbars.homespeaker": {
       "name": "HomeSpeaker",
-      "versionCode": 4,
-      "versionName": "1.2.1",
-      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/homespeaker-v1.2.1/HomeSpeaker-v1.2.1.apk",
-      "notes": "Исправлена запись голоса в диалоге ИИ (остановка микрофона на время TTS и сигнала «динь» для исключения эха, мгновенный старт по кнопке «✦ Диалог ИИ» и подробное логирование [AI]). Добавлен локальный Wi-Fi сервер логов (:8777/logs и :8777/status) для мгновенной диагностики без пересылки скриншотов."
+      "versionCode": 5,
+      "versionName": "1.2.2",
+      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/homespeaker-v1.2.2/HomeSpeaker-v1.2.2.apk",
+      "notes": "Обновлены актуальные модели Gemini 3.8 Flash / 3.5 Flash-Lite с автоматическим определением доступных моделей через /v1beta/models (больше никогда не сломается при обновлении версий Google) и актуальные бесплатные модели Groq (openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b). Запросы прогноза на завтра и погоды в других городах теперь автоматически идут в Gemini с живым поиском Google."
     }
   }
 }
