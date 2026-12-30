@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T09:08:37Z",
+  "updated_at": "2026-12-30T09:34:55Z",
   "apps": {
     "com.carhomelite.launcher": {
       "name": "CarHomeLite",
@@ -24,10 +24,10 @@
     },
     "com.israbars.homespeaker": {
       "name": "HomeSpeaker",
-      "versionCode": 2,
-      "versionName": "1.1.0",
-      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/homespeaker-v1.1.0/HomeSpeaker-v1.1.0.apk",
-      "notes": "Автозапуск живого общения Gemini Live по команде «Анубис, поговорим / открой Джемини» (через встроенные Спец. возможности без рута) с корректной передачей микрофона на Android 9 и автовозвратом к «Анубису» после завершения разговора или паузы. Добавлена милая минималистичная анимация пробуждения «Анубиса» на экране Дзен-часов (глазки открываются, живая волна голоса и улыбка ^ ^ при выполнении команды)."
+      "versionCode": 3,
+      "versionName": "1.2.0",
+      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/homespeaker-v1.2.0/HomeSpeaker-v1.2.0.apk",
+      "notes": "Встроенный голосовой диалог ИИ прямо внутри HomeSpeaker (работает на Android 9 Huawei Nova 3 без приложения Google): бесплатный Gemini API с живым поиском Google (новости, погода, факты) + автоматический резерв Groq API, непрерывный разговор без повторения «Анубис» (до «Спасибо, пока» или тишины), анимация речи + субтитры ответа. Команда «Включи музыку» без названия теперь запускает «Мою волну»."
     }
   }
 }
