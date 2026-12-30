@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:14:14Z",
+  "updated_at": "2026-12-30T09:08:37Z",
   "apps": {
     "com.carhomelite.launcher": {
       "name": "CarHomeLite",
@@ -24,10 +24,10 @@
     },
     "com.israbars.homespeaker": {
       "name": "HomeSpeaker",
-      "versionCode": 1,
-      "versionName": "1.0.0",
-      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/homespeaker-v1.0.0/HomeSpeaker-v1.0.0.apk",
-      "notes": "Первая сборка HomeSpeaker для Huawei Nova 3 (3.5 мм AUX): Дзен-часы с погодой и единственной кнопкой всплывающего меню (Яндекс Музыка, MyTube, Gemini, мини-плеер, громкость), локальный Wake Word «Анубис» на базе TinyASR + TinyLID (офлайн, без API-ключей), музыка по умолчанию в Яндекс Музыку (или в MyTube при добавлении «на ютубе»), эконом-режим экрана (вспыхивает на 1 минуту при обращении) и голосовые ответы TTS на таймер, время и погоду."
+      "versionCode": 2,
+      "versionName": "1.1.0",
+      "apkUrl": "https://github.com/israbars/CarAppsReleases/releases/download/homespeaker-v1.1.0/HomeSpeaker-v1.1.0.apk",
+      "notes": "Автозапуск живого общения Gemini Live по команде «Анубис, поговорим / открой Джемини» (через встроенные Спец. возможности без рута) с корректной передачей микрофона на Android 9 и автовозвратом к «Анубису» после завершения разговора или паузы. Добавлена милая минималистичная анимация пробуждения «Анубиса» на экране Дзен-часов (глазки открываются, живая волна голоса и улыбка ^ ^ при выполнении команды)."
     }
   }
 }
